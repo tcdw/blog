@@ -115,6 +115,7 @@ async function renderBackgroundPng(includeIdent: boolean = true) {
           display: "flex",
           position: "relative",
           flexDirection: "column",
+          boxSizing: "border-box",
           width: "1120px",
           height: "550px",
           margin: "40px",
@@ -160,6 +161,7 @@ async function renderBackgroundPng(includeIdent: boolean = true) {
               width={70}
               height={70}
               style={{
+                boxSizing: "border-box",
                 width: "70px",
                 height: "70px",
                 borderRadius: "70px",
