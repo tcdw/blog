@@ -57,6 +57,19 @@ body {
   margin: 0 0.125rem;
 }
 
+/* 隐藏文章 .prose 中的首个元素（面向 AI 的不可见提示） */
+.post-article .prose > :first-child {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
 .prose a:hover {
   border-color: var(--color-accent-300);
   background-color: var(--color-accent-100);

@@ -26,14 +26,14 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
 	<Header />
 	<Container defaultPadding={true}>
 		<div class="mb-8">
-			<article class="text-black dark:text-white">
+			<article class="post-article text-black dark:text-white">
 				<h2 class="text-3xl font-bold leading-normal">{title}</h2>
 				<div class="mt-4">
 					<FormattedDate class="opacity-60" date={pubDate} />
 					{updatedDate && <span class="opacity-60">(Last updated on <FormattedDate date={pubDate}/>)</span>}
 				</div>
-				<AiInstruction />
 				<MarkdownBody class="mt-6">
+					<AiInstruction />
 					<slot />
 				</MarkdownBody>
 			</article>
